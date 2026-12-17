@@ -1,6 +1,8 @@
 # Agent Work Log
 A shared work log for people and AI agents. See what’s running, what needs your input, and what’s been verified, without digging through chat or managing another task board.
 
+**Setting up an agent?** Start with [Agent start here](docs/agent-start.md) and its copyable kickoff prompt.
+
 ## Try it
 
 Serve the `docs` directory with Python, then open http://127.0.0.1:8000.
