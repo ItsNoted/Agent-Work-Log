@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "id": "sample-report-verified",
+      "task": "sample-report",
+      "project": "Documentation",
+      "kind": "verified",
+      "at": "2026-01-14T16:30:00Z",
+      "title": "Checked the new search guide",
+      "summary": "The guide opens and both example queries run.",
+      "evidence": "Rendered preview and tested both example queries.",
+      "next": "Ready for the owner to review."
+    },
+    {
+      "id": "sample-import-needs-review",
+      "task": "sample-import",
+      "project": "Catalog",
+      "kind": "needs-review",
+      "at": "2026-01-14T16:18:00Z",
+      "title": "Choose how to handle ambiguous entries",
+      "summary": "Seven entries match more than one edition. No records were changed.",
+      "evidence": "Edition review found conflicting identifiers.",
+      "next": "Choose whether to leave the seven entries for manual review."
+    },
+    {
+      "id": "sample-media-running",
+      "task": "sample-media",
+      "project": "Media",
+      "kind": "running",
+      "at": "2026-01-14T16:02:00Z",
+      "title": "Copying the sample archive",
+      "summary": "The copy is in progress. A separate verification pass will follow.",
+      "evidence": "Copy process reported 320 of 1,800 example files.",
+      "next": "Compare file counts and spot-check checksums after copying."
+    },
+    {
+      "id": "sample-report-started",
+      "task": "sample-report",
+      "project": "Documentation",
+      "kind": "running",
+      "at": "2026-01-14T15:40:00Z",
+      "title": "Checking the search guide",
+      "summary": "Opened the draft and started testing the printed examples.",
+      "next": "Confirm both query results and check the published preview."
+    }
+  ]
+}
